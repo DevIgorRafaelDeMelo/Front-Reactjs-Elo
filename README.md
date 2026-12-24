@@ -26,3 +26,10 @@ a dados reais antes da homologação e dos backups.
 
 Configuração inicial e senhas são as mesmas do sistema no Railway (não as
 senhas do servidor local no PC). O endereço do backend está em server.mjs.
+
+## Vercel
+A configuração vercel.json usa a interface estática em public/ e a função
+api/index.mjs para encaminhar requisições ao Railway sem abrir CORS. O
+servidor direto do Railway continua indicado para anexos maiores que o
+limite de payload da Vercel (4,5 MB). Nenhuma variável de senha deve ser
+armazenada no Vercel ou no repositório.
